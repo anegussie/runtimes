@@ -350,6 +350,47 @@
               "text"
             ]
           }
+        },
+        "qwen4-35b-a3b-iq3-xxs-splash": {
+          "name": "Qwen4 35B A3B UD-IQ3_XXS via Splash option 27",
+          "limit": {
+            "context": 114688,
+            "input": 106496,
+            "output": 8192
+          },
+          "modalities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "reasoning": true,
+          "options": {
+            "reasoning_effort": "none"
+          },
+          "variants": {
+            "thinking": {
+              "reasoning_effort": "low",
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            },
+            "fast": {
+              "reasoning_effort": "none",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "bounded-compaction": {
+              "max_tokens": 2048,
+              "reasoning_effort": "none",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            }
+          }
         }
       }
     }
